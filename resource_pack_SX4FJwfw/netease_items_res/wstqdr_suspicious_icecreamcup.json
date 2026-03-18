@@ -1,0 +1,12 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "minecraft:icon": "wstqdr:suspicious_icecreamcup",
+            "minecraft:use_animation": "eat"
+        },
+        "description": {
+            "identifier": "wstqdr:suspicious_icecreamcup"
+        }
+    }
+}

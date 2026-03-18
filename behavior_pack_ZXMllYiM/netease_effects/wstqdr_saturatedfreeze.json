@@ -1,0 +1,16 @@
+{
+    "format_version": "1.10",
+    "minecraft:effect": {
+        "components": {
+            "minecraft:icon": "wstqdr_saturatedfreeze",
+            "minecraft:particle_color": [
+                164,
+                239,
+                255
+            ]
+        },
+        "description": {
+            "identifier": "wstqdr:saturatedfreeze"
+        }
+    }
+}

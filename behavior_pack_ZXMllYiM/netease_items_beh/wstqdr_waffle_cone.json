@@ -1,0 +1,18 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "minecraft:food": {
+                "can_always_eat": true,
+                "nutrition": 2,
+                "saturation_modifier": "low"
+            },
+            "minecraft:use_duration": 32.0,
+            "netease:compostable": 85
+        },
+        "description": {
+            "category": "wstqdr_frozen_food",
+            "identifier": "wstqdr:waffle_cone"
+        }
+    }
+}

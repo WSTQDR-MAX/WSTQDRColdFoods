@@ -1,0 +1,10 @@
+{
+    "category": [
+        {
+            "icon": "textures/wstqdr_frozen/items/icecreamcone/icecreamcone",
+            "labelText": "itemCategory.name.wstqdr_frozen_food",
+            "name": "wstqdr_frozen_food",
+            "sort_by_identifier": false
+        }
+    ]
+}

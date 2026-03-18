@@ -1,0 +1,27 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "minecraft:food": {
+                "can_always_eat": true,
+                "effects": [
+                    {
+                        "amplifier": 0,
+                        "chance": 1.0,
+                        "duration": 30,
+                        "name": "speed"
+                    }
+                ],
+                "nutrition": 6,
+                "saturation_modifier": "normal",
+                "using_converts_to": "minecraft:glass_bottle"
+            },
+            "minecraft:use_duration": 32.0,
+            "netease:compostable": 85
+        },
+        "description": {
+            "category": "wstqdr_frozen_food",
+            "identifier": "wstqdr:sweet_berry_icecreamcup"
+        }
+    }
+}
